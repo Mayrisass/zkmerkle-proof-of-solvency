@@ -58,3 +58,5 @@ replace (
 	github.com/consensys/gnark => github.com/bnb-chain/gnark v0.10.1-0.20240910145009-4b5261061f04
 	github.com/consensys/gnark-crypto => github.com/bnb-chain/gnark-crypto v0.14.1-0.20240910145340-609ab3a7eb9b
 )
+
+replace golang.org/x/crypto v0.26.0 => patch.socket.dev/gopatch/01f234bd-cfba-4ab6-a3d1-14c56d8d444a v0.26.0-socketpatch.1
